@@ -2,9 +2,11 @@
 
 A complete, production-oriented multi-vendor fashion and lifestyle e-commerce application built with **React, TypeScript, Vite, Tailwind CSS, Redux Toolkit, React Router, Lucide React**, and **Supabase** (PostgreSQL, Auth, Storage, Edge Functions, and Row Level Security) with **Razorpay** and **Cash on Delivery (COD)** payments.
 
-## Live Store
+## Storefront
 
-Visit the live site: [https://prernaingale501-bit.github.io/verve_loom/](https://prernaingale501-bit.github.io/verve_loom/)
+Storefront URL: [https://prernaingale501-bit.github.io/verve_loom/](https://prernaingale501-bit.github.io/verve_loom/)
+
+To publish it the first time, enable **Settings → Pages → Build and deployment → Source: GitHub Actions** in the repository. The deployment workflow then publishes the site on pushes to `main`.
 
 ## Quick Setup Guide
 
