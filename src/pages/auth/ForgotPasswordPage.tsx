@@ -14,7 +14,7 @@ export function ForgotPasswordPage() {
     e.preventDefault();
     setLoading(true);
     const { error } = await supabase.auth.resetPasswordForEmail(email, {
-      redirectTo: `${window.location.origin}/reset-password`,
+      redirectTo: new URL(`${import.meta.env.BASE_URL}reset-password`, window.location.origin).href,
     });
     setLoading(false);
     if (error) {

@@ -48,7 +48,7 @@ export default function App() {
   }, [user?.id, dispatch]);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="flex min-h-screen flex-col bg-[#F7F4ED] text-[#202B2A]">
         <Navbar />
         <main className="flex-1">

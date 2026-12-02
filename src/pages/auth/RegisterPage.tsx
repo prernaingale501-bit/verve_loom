@@ -37,7 +37,7 @@ export function RegisterPage() {
       email,
       password,
       options: {
-        emailRedirectTo: `${window.location.origin}/login`,
+        emailRedirectTo: new URL(`${import.meta.env.BASE_URL}login`, window.location.origin).href,
         data: {
           full_name: fullName,
           phone,
