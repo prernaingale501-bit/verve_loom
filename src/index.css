@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+    background-color: #F7F4ED;
+    color: #202B2A;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-[#123C3A] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#0D2C2A] disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-[#D5A56D] px-5 py-2.5 text-sm font-semibold text-[#202B2A] transition hover:bg-[#c69358] disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-[#123C3A]/30 bg-white px-4 py-2 text-sm font-medium text-[#123C3A] transition hover:border-[#123C3A] hover:bg-[#E9E3D8]/40;
+}
+
+.input-field {
+  @apply w-full rounded-lg border border-[#758B83]/30 bg-white px-3.5 py-2.5 text-sm text-[#202B2A] placeholder:text-[#758B83] focus:border-[#123C3A] focus:outline-none focus:ring-2 focus:ring-[#123C3A]/15;
+}
+
+.card-surface {
+  @apply rounded-xl border border-[#E9E3D8] bg-white shadow-sm;
+}
